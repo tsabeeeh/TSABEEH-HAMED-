@@ -1,304 +1,42 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,30:0a192f,60:112240,100:1d3461&height=220&section=header&text=Tsabeeh%20Hamed&fontSize=58&fontColor=64ffda&animation=fadeIn&fontAlignY=36&desc=Data%20Analytics%20%7C%20Business%20Intelligance%20BI%20%7&descAlignY=57&descColor=8892b0&fontStyle=bold"/>
+# Tsabeeh Hamed
 
-<br/>
+**BI and data analytics.** I turn messy operational data into numbers a manager can act on: governed KPIs, SQL that reconciles, and dashboards that survive a follow-up question.
 
-
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/tsabeh-hamed-data-analyst">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:tsabehamed@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/tsabeeeh">
-  <img src="https://img.shields.io/github/followers/tsabeeeh?label=Follow&style=for-the-badge&logo=github&color=0d1117"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=tsabeeeh&style=for-the-badge&color=64ffda&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tsabeh--hamed--data--analyst-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tsabeh-hamed-data-analyst)
+[![Email](https://img.shields.io/badge/Email-tsabehhamed@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tsabehhamed@gmail.com)
 
 </div>
 
+## What I do
 
-## 👨‍💻 About Me
+Three years in business intelligence and data analytics. I build the layer between raw operational data and the decision: the definition of the metric, the query behind it, the check that proves it reconciles, and the view that makes it readable.
 
-<br/>
+Currently freelance: BI consulting and teaching data analysis.
 
-🎯 &nbsp;I'm a **Data Analyst** who transforms complex, messy data into **clear, actionable insights** that power real business decisions.
+**Tools:** Power BI (DAX, Power Query, data modelling) · SQL Server (T-SQL, window functions, CTEs) · Python (pandas, matplotlib) · Excel (pivot tables, slicers)
 
-📊 &nbsp;I believe in understanding **why** before jumping to **how** — context drives every analysis I do.
+**Certifications:** PL-300 Power BI Data Analyst · DP-600 Fabric Analytics Engineer · DP-700 Fabric Data Engineer
 
-🤖 &nbsp;Beyond BI tools, I apply **Machine Learning** to enhance analytical outcomes with predictive intelligence.
+## Selected work
 
-🌍 &nbsp;Based in **Egypt**, open to **remote & freelance** opportunities worldwide.
+| Project | What it shows |
+| --- | --- |
+| [Airlines loyalty](https://github.com/tsabeeeh/Airlines_Analysis_Using_Power-BI) | Two-page Power BI report on 16,746 loyalty members: CLV segmentation, churn by year, where the revenue sits. 2,067 members churned. |
+| [Loan portfolio](https://github.com/tsabeeeh/financial_Loan_Analysis_Using_Power_BI) | 38,576 loans, 435.76M funded, 473.07M received. Charge-off exposure of 28.24M in unrecovered principal, and the DAX behind a field parameter that drives the whole page. |
+| [Bike store SQL](https://github.com/tsabeeeh/Bike-Store-Analysis-Using-SQL-Server-and-Power-BI) | Nine tables in T-SQL: revenue built from list price, discount and quantity, top customers, and the best-selling product per store with `RANK() OVER (PARTITION BY …)`. |
+| [Hotel cancellations](https://github.com/tsabeeeh/Hotel-Booking-Analysis-Using-Python) | 119,390 bookings, 37.0% cancelled. Lead time, segment and booking history as drivers, and 16.7M of room revenue lost. Python notebook plus Power BI. |
+| [Pizza sales pipeline](https://github.com/tsabeeeh/Pizza-Sales-Analysis-Using-SQL-Server-Power-bi) | Four tables to one dashboard: every KPI checked in SQL first, then the menu and demand view. 817,860 in revenue, two clear demand peaks. |
+| [Healthcare billing](https://github.com/tsabeeeh/Billing-Analysis-Using-Excel) | An Excel dashboard with pivot tables and slicers: 3.36M billed across five providers, three insurers and seven procedures, with a cost-to-billing reconciliation. |
 
-💡 &nbsp;My philosophy: *data quality first, visualization second, insight always.*
+## How I work
 
-🚀 &nbsp;Currently deepening expertise in **AI-driven decision analytics**.
+1. **Define before I build.** One definition per metric, written down, with its exclusions. Two numbers with the same name are a bug.
+2. **Reconcile before I publish.** Every reported figure gets recomputed from the raw rows and compared. If the two disagree, the report is wrong.
+3. **Answer the question that was asked.** A dashboard earns its place by changing a decision: who to call, what to stop, where to put the next shift.
+4. **Say what the data cannot tell you.** Every project README has a limits section, and it is not decoration.
 
-<br/>
+## Contact
 
----
-
-<br/>
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-### 📊 Business Intelligence & Analytics
-<br/>
-
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft&logoColor=white)
-
-<br/>
-
-### 🐍 Python Ecosystem
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-<br/>
-
-### 🤖 Machine Learning & AI
-<br/>
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-
-<br/>
-
-### 🗄️ Databases & Tools
-<br/>
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-<br/>
-
----
-
-## 🔍 Core Analytical Competencies
-
-<br/>
-
-<table>
-<tr>
-<td width="50%">
-
-### 📐 Data Engineering
-- 🔧 Advanced **data cleaning** & transformation pipelines
-- 🔗 Complex **SQL** — CTEs, Window Functions, Subqueries
-- ⚡ **Power Query** for automated data refresh
-- ✅ Data validation & quality assurance frameworks
-
-</td>
-<td width="50%">
-
-### 📈 Analytics & Visualization
-- 📊 Interactive **Power BI** dashboards with DAX modeling
-- 🎨 Data storytelling with **Matplotlib** & **Seaborn**
-- 🔎 Trend analysis, pattern recognition & anomaly detection
-- 📉 KPI monitoring & business performance reporting
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🤖 Predictive Analytics
-- 🧠 Supervised learning: **Regression & Classification**
-- 🔬 **Feature engineering** & model evaluation
-- 🌐 Neural networks fundamentals
-- 🎯 ML for decision support — not black-box predictions
-
-</td>
-<td width="50%">
-
-### 💼 Business Acumen
-- 🗺️ Translating business questions → structured data problems
-- 📣 Communicating insights to **non-technical stakeholders**
-- 🏆 Connecting data outcomes to **real business impact**
-- 🔄 Iterative analysis aligned with strategic objectives
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-## 🎓 Microsoft Certifications
-
-<br/>
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/">
-    <img src="https://img.shields.io/badge/PL--300-Power_BI_Data_Analyst_Associate-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  </a>
-  <br/><br/>
-  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="110" alt="PL-300 Badge"/>
-  <br/><br/>
-  <b>Microsoft Certified</b><br/>
-  <sub>Power BI Data Analyst Associate</sub><br/><br/>
-  <img src="https://img.shields.io/badge/PL--300-Passed_✓-success?style=flat-square&logo=microsoft"/>
-</td>
-
-<td align="center" width="33%">
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/">
-    <img src="https://img.shields.io/badge/DP--600-Fabric_Analytics_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  </a>
-  <br/><br/>
-  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="110" alt="DP-600 Badge"/>
-  <br/><br/>
-  <b>Microsoft Certified</b><br/>
-  <sub>Fabric Analytics Engineer Associate</sub><br/><br/>
-  <img src="https://img.shields.io/badge/DP--600-Passed_✓-success?style=flat-square&logo=microsoft"/>
-</td>
-
-<td align="center" width="33%">
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/">
-    <img src="https://img.shields.io/badge/DP--700-Fabric_Data_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  </a>
-  <br/><br/>
-  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="110" alt="DP-700 Badge"/>
-  <br/><br/>
-  <b>Microsoft Certified</b><br/>
-  <sub>Fabric Data Engineer Associate</sub><br/><br/>
-  <img src="https://img.shields.io/badge/DP--700-Passed_✓-success?style=flat-square&logo=microsoft"/>
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-> 🏅 *All certifications issued by **Microsoft** — verified via Microsoft Learn*
-
-</div>
-
-<br/>
-
-
----
-
-## 💡 My Data Analyst Mindset
-
-```python
-class DataAnalyst:
-
-    def __init__(self):
-        self.name        = "Tsabeh Hamed"
-        self.role        = "Data Analyst"
-        self.location    = "Egypt 🇪🇬"
-        self.philosophy  = "Why before How — context drives every analysis"
-        self.available   = "Remote & Freelance Ready 🌍"
-
-    @property
-    def certifications(self):
-        return [
-            "🏅 PL-300 — Microsoft Power BI Data Analyst Associate",
-            "🏅 DP-600 — Microsoft Fabric Analytics Engineer Associate",
-            "🏅 DP-700 — Microsoft Fabric Data Engineer Associate",
-        ]
-
-    @property
-    def tech_stack(self):
-        return {
-            "BI & Reporting" : ["Excel", "Power BI", "DAX", "Power Query"],
-            "Databases"      : ["SQL Server", "T-SQL", "CTEs", "Window Functions"],
-            "Python"         : ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
-            "ML & AI"        : ["Scikit-learn", "TensorFlow", "Keras"],
-        }
-
-    def what_makes_me_different(self):
-        return [
-            "📌 Strong foundation in both BI and Python analytics",
-            "🎯 Analytical mindset: WHY first, HOW second",
-            "🔗 Connect data insights to real business impact",
-            "📣 Translate complexity into clarity for stakeholders",
-            "🚀 Continuous learner in analytics, ML & AI",
-        ]
-
-me = DataAnalyst()
-```
-
-<br/>
-
----
-
-## 📈 Skills Proficiency
-
-<br/>
-
-| Skill | Proficiency | Level |
-|---|---|---|
-| **Microsoft Excel** | ████████████████████ 95% | ⭐⭐⭐⭐⭐ Expert |
-| **SQL Server** | ██████████████████░░ 88% | ⭐⭐⭐⭐⭐ Expert |
-| **Power BI & DAX** | ██████████████████░░ 85% | ⭐⭐⭐⭐⭐ Expert |
-| **Python (Pandas/NumPy)** | ████████████████░░░░ 80% | ⭐⭐⭐⭐ Advanced |
-| **Data Visualization** | ████████████████░░░░ 80% | ⭐⭐⭐⭐ Advanced |
-| **Machine Learning** | █████████████░░░░░░░ 65% | ⭐⭐⭐ Intermediate |
-| **Deep Learning** | ███████████░░░░░░░░░ 55% | ⭐⭐⭐ Intermediate |
-
-<br/>
-
----
-
-## 📬 Let's Connect & Collaborate
-
-<br/>
-
-<div align="center">
-
-> 💼 *Open to Data Analyst roles, BI projects, freelance analytics work & collaborations*
-
-<br/>
-
-<a href="https://www.linkedin.com/in/tsabeh-hamed-data-analyst">
-  <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:tsabehamed@gmail.com">
-  <img src="https://img.shields.io/badge/Send_Me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
----
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d3461,50:112240,100:0d0d1a&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=64ffda&animation=twinkling&fontAlignY=65"/>
-
-</div>
+Open to data analyst and BI roles. tsabehhamed@gmail.com · [LinkedIn](https://www.linkedin.com/in/tsabeh-hamed-data-analyst)
