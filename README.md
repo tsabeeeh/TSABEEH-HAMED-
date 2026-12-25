@@ -7,6 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tsabeh--hamed--data--analyst-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tsabeh-hamed-data-analyst)
 [![Email](https://img.shields.io/badge/Email-tsabehhamed@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tsabehhamed@gmail.com)
 
+**[Portfolio: 40 projects, with live dashboards you can filter](https://files.instinct.com/3fnrm72iq94d-tsabeeh-hamed-bi-and-data-analyst)** · [same catalogue on Notion](https://app.notion.com/p/Tsabeeh-Hamed-Business-intelligence-and-reporting-4412cf8664ce81abad4beaaee5320bd9)
+
 </div>
 
 ## What I do
